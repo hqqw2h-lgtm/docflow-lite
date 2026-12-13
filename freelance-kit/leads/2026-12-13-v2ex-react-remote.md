@@ -33,7 +33,7 @@
 
 我是 hqq，独立开发，主栈 React + TypeScript，做过管理端与文档处理产品 DocFlow Lite（React/Vite + FastAPI + 本地 LLM 抽取）。能独立完成页面、组件与 API 联调，习惯 GitHub 协作和英文文档。
 
-可投入：每周约 15 小时，远程，期望时薪 100 元（可按任务试 1–2 天再定长期）。
+可投入：每周约 40 小时，远程，期望时薪 100 元（可按任务试 1–2 天再定长期）。
 
 链接：
 - GitHub：https://github.com/hqqw2h-lgtm
