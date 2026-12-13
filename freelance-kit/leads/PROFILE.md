@@ -3,7 +3,8 @@
 | 项 | 值 | 来源 |
 |----|----|------|
 | 对外称呼 | hqq | 由邮箱推断 |
-| 邮箱 | hqq.w2h@gmail.com | 用户提供 |
+| 邮箱 | hqq.w2h@gmail.com | 用户提供（对外发信必须用这个） |
+| 临时收件箱 | hqqw2h32854@euploading.com | mail.tm，仅能收不能发；不适合当求职发件人 |
 | GitHub | https://github.com/hqqw2h-lgtm | 仓库所有者 |
 | 代表作 | DocFlow Lite（本仓库） | 现有项目 |
 | 每周投入 | 40 小时 | 用户确认 |
