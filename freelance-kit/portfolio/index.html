@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>[你的名字] · 独立开发者</title>
+    <meta
+      name="description"
+      content="React / FastAPI / 文档结构化。接小站改版、管理后台、文档抽取与私有化小工具。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="top">
+      <a class="brand" href="#top">[你的名字]</a>
+      <nav class="nav">
+        <a href="#work">作品</a>
+        <a href="#offer">能做什么</a>
+        <a href="#contact" class="nav-cta">谈需求</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">独立开发 · 按范围报价</p>
+          <h1 class="brand-hero">[你的名字]</h1>
+          <p class="lede">
+            把半成品后台和堆成山的文档，收成能验收的小系统。React、FastAPI、本地
+            LLM 文档抽取。
+          </p>
+          <div class="cta-row">
+            <a class="btn primary" href="#contact">发需求拿报价</a>
+            <a class="btn ghost" href="#work">看代表作</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="flow-stage">
+            <div class="doc-stack">
+              <span class="sheet s1"></span>
+              <span class="sheet s2"></span>
+              <span class="sheet s3">
+                <i></i><i></i><i></i><i></i>
+              </span>
+            </div>
+            <div class="flow-arrow">
+              <span></span>
+            </div>
+            <pre class="json-pane"><code>{
+  "vendor": "Acme",
+  "total": 1280.50,
+  "date": "2026-03-12"
+}</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="section work">
+        <div class="section-head">
+          <h2>代表作品</h2>
+          <p>DocFlow Lite — 个人文档智能处理工作区</p>
+        </div>
+        <article class="case">
+          <div class="case-body">
+            <p class="case-label">案例</p>
+            <h3>DocFlow Lite</h3>
+            <p>
+              租户与 Workspace、期望输出 Schema、样本校正、Prompt
+              版本与抽取任务闭环。默认对接本地 Ollama，适合私有化试跑。
+            </p>
+            <ul class="tags">
+              <li>React + TypeScript</li>
+              <li>FastAPI + SQLite</li>
+              <li>文档 → JSON</li>
+              <li>Ollama</li>
+            </ul>
+            <p class="case-note">
+              仓库可本地演示；对外接单时用脱敏样例说明能力边界。
+            </p>
+          </div>
+          <div class="case-panel" aria-hidden="true">
+            <div class="mini-ui">
+              <div class="mini-bar"><span></span><span></span><span></span></div>
+              <div class="mini-grid">
+                <div class="mini-side"></div>
+                <div class="mini-main">
+                  <div class="mini-row"></div>
+                  <div class="mini-row short"></div>
+                  <div class="mini-row"></div>
+                  <div class="mini-chip"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="offer" class="section offer">
+        <div class="section-head">
+          <h2>适合找我的事</h2>
+          <p>优先 1–3 天能验收的小单，范围写清再开工。</p>
+        </div>
+        <ul class="offer-list">
+          <li>
+            <strong>页面与后台</strong>
+            <span>React 管理端改版、增删改查模块、交互修缮</span>
+          </li>
+          <li>
+            <strong>接口与小工具</strong>
+            <span>FastAPI 接口包、脚本自动化、本地可运行工具</span>
+          </li>
+          <li>
+            <strong>文档结构化</strong>
+            <span>发票 / 表单 / 合同字段抽取到 JSON 或 Excel</span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="section-head">
+          <h2>下一步</h2>
+          <p>发问题、样例、期望交付物。我回范围、工期、固定价。</p>
+        </div>
+        <div class="contact-block">
+          <a class="contact-line" href="mailto:[你的邮箱]">[你的邮箱]</a>
+          <p class="contact-sub">微信：[你的微信号] · 同城可约语音对齐需求</p>
+          <p class="contact-sub muted">不接灰产、未授权抓取、侵权用途。</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span>© <span id="y"></span> [你的名字]</span>
+      <span>按清单交付 · 定金开工</span>
+    </footer>
+
+    <script>
+      document.getElementById("y").textContent = String(new Date().getFullYear());
+    </script>
+  </body>
+</html>
